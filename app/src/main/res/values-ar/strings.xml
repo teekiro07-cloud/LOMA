@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مكتبة ياسين</string>
+    <string name="no_printer_selected">لم يتم اختيار طابعة</string>
+    <string name="tap_to_connect">اضغط هنا للبحث أو إدخال IP الطابعة</string>
+    <string name="select_printer_first">يرجى اختيار الطابعة أولاً</string>
+    <string name="print_documents">طباعة المستندات والصور</string>
+    <string name="scan_documents">مسح ضوئي (سكانر eSCL)</string>
+    <string name="comprehensive_settings">الإعدادات الشاملة</string>
+    <string name="manual_ip_title">إضافة طابعة برقم IP</string>
+    <string name="enter_valid_ip">يرجى إدخال عنوان IP صحيح</string>
+    <string name="connect_printer">اتصال</string>
+    <string name="discovered_printers">الطابعات المكتشفة على الشبكة</string>
+    <string name="copies_hint">عدد النسخ</string>
+    <string name="color_printing">طباعة ألوان</string>
+    <string name="one_sided">وجه واحد</string>
+    <string name="duplex_long">وجهين (حافة طويلة)</string>
+    <string name="duplex_short">وجهين (حافة قصيرة)</string>
+    <string name="accounting_code_hint">كود المحاسبة / PIN (اختياري)</string>
+    <string name="pin_print_settings">تثبيت هذه الإعدادات كافتراضي</string>
+    <string name="lock_print_settings">تثبيت وحفظ إعدادات الطباعة تلقائياً</string>
+    <string name="save_settings">حفظ جميع الإعدادات</string>
+    <string name="settings_pinned_msg">تم تثبيت إعدادات الطباعة بنجاح</string>
+    <string name="settings_saved_msg">تم حفظ الإعدادات الشاملة بنجاح</string>
+    <string name="print_now">اطبع الآن</string>
+    <string name="color_scan">مسح بالألوان</string>
+    <string name="start_scan">ابدأ المسح الضوئي</string>
+    <string name="scan_saved">تم حفظ الملف في Downloads/YassinLibraryPrint</string>
+</resources>

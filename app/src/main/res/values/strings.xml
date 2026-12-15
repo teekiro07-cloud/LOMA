@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مكتبة ياسين</string>
+    <string name="no_printer_selected">No printer selected</string>
+    <string name="tap_to_connect">Tap here to search or enter IP</string>
+    <string name="select_printer_first">Please select a printer first</string>
+    <string name="print_documents">Print Documents &amp; Photos</string>
+    <string name="scan_documents">Scan Document (eSCL)</string>
+    <string name="comprehensive_settings">Comprehensive Settings</string>
+    <string name="manual_ip_title">Add Printer by IP Address</string>
+    <string name="enter_valid_ip">Please enter a valid IP address</string>
+    <string name="connect_printer">Connect</string>
+    <string name="discovered_printers">Discovered Network Printers</string>
+    <string name="copies_hint">Copies (1-999)</string>
+    <string name="color_printing">Color Printing</string>
+    <string name="one_sided">One-Sided</string>
+    <string name="duplex_long">Two-Sided (Long Edge)</string>
+    <string name="duplex_short">Two-Sided (Short Edge)</string>
+    <string name="accounting_code_hint">Job Accounting / User PIN (Optional)</string>
+    <string name="pin_print_settings">Pin These Settings as Default</string>
+    <string name="lock_print_settings">Lock &amp; Pin Print Settings</string>
+    <string name="save_settings">Save All Settings</string>
+    <string name="settings_pinned_msg">Print settings pinned as default</string>
+    <string name="settings_saved_msg">Settings saved successfully</string>
+    <string name="print_now">Print Now</string>
+    <string name="color_scan">Color Scan</string>
+    <string name="start_scan">Start Scan</string>
+    <string name="scan_saved">Scan saved to Downloads/YassinLibraryPrint</string>
+</resources>

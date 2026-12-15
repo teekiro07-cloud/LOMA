@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/comprehensive_settings"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switchLockSettings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/lock_print_settings" />
+
+        <EditText
+            android:id="@+id/etDefaultCopies"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="@string/copies_hint"
+            android:inputType="number"
+            android:text="1" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switchDefaultColor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/color_printing" />
+
+        <RadioGroup
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+            <RadioButton android:id="@+id/rbDefOneSided" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/one_sided" />
+            <RadioButton android:id="@+id/rbDefDuplexLong" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/duplex_long" />
+            <RadioButton android:id="@+id/rbDefDuplexShort" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/duplex_short" />
+        </RadioGroup>
+
+        <RadioGroup
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp">
+            <RadioButton android:id="@+id/rbDefA4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="A4" />
+            <RadioButton android:id="@+id/rbDefA5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:text="A5" />
+            <RadioButton android:id="@+id/rbDefA3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:text="A3" />
+        </RadioGroup>
+
+        <EditText
+            android:id="@+id/etDefaultPin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="@string/accounting_code_hint"
+            android:inputType="numberPassword" />
+
+        <Button
+            android:id="@+id/btnSaveAllSettings"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="20dp"
+            android:text="@string/save_settings" />
+    </LinearLayout>
+</ScrollView>
